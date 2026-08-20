@@ -1,0 +1,87 @@
+Here is the updated version with the requested changes:
+
+1. Title
+
+CharuMathi Mart – Smart Online Retail Platform
+
+2. Domain
+
+Flipkart / E-commerce / Online Retail
+
+3. Who is the user?
+
+Shoppers: Individuals looking to buy groceries, household items, and lifestyle products conveniently.
+
+Vendors/Sellers: Small businesses or suppliers who want to list and sell their products online.
+
+Admins: Platform managers who oversee operations, product listings, and user management.
+
+
+4. What problem are we solving?
+
+In many towns and cities, customers struggle with finding reliable online shopping platforms that deliver daily essentials quickly and affordably. Local vendors often lack a digital presence, limiting their reach. For example, a working professional in Tiruchirappalli may not have time to visit multiple stores for groceries and household items. CharuMathi Mart, inspired by the Flipkart shopping model, bridges this gap by connecting local vendors with customers through a seamless online marketplace, ensuring convenience, trust, and efficiency.
+
+5. Proposed Solution
+
+CharuMathi Mart will:
+
+Provide a user-friendly shopping app for customers to browse, search, and purchase products.
+
+Enable vendors to list products, manage inventory, and track sales.
+
+Offer secure payment options (UPI, cards, wallets).
+
+Include order tracking and delivery management.
+
+Provide admin dashboards for monitoring transactions, resolving disputes, and managing promotions.
+
+
+6. Core Entities / Database Tables
+
+Users (customers, vendors, admins)
+
+Products (name, category, price, stock, vendor ID)
+
+Orders (order ID, user ID, product details, status)
+
+Payments (transaction ID, order ID, amount, method, status)
+
+Vendors (vendor ID, store details, product listings)
+
+Reviews & Ratings (user ID, product ID, rating, feedback)
+
+
+7. User Roles & Permissions
+
+Admin: Manage users, approve vendors, oversee transactions, handle complaints.
+
+Vendor: Add/edit products, manage stock, view sales reports.
+
+Customer: Browse products, place orders, make payments, leave reviews.
+
+
+8. Success Criteria
+
+A customer should be able to find and order a product in under 2 minutes.
+
+Vendors should be able to list a new product in under 5 minutes.
+
+Orders should be trackable in real time until delivery.
+
+Admins should be able to resolve disputes within 24 hours.
+
+
+9. Out of Scope
+
+International shipping and logistics.
+
+Advanced AI-based product recommendations (initial phase).
+
+In-house delivery fleet (third-party logistics will be used initially).
+
+Social media integration for product promotions.
+
+
+10. Chosen Track
+
+Python – Django (for a robust backend, ORM support, and scalability).
